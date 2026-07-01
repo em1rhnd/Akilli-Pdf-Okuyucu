@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Apple tarzı sistem gri tonu -->
+    <solid android:color="#F2F2F7" />
+    <corners
+        android:topLeftRadius="20dp"
+        android:topRightRadius="20dp" />
+    <!-- Üst kısma hafif bir çizgi (border) -->
+    <stroke
+        android:width="1dp"
+        android:color="#D1D1D6" />
+</shape>

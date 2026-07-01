@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/searchBar"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:background="#FF0000"
+    android:elevation="10dp"
+    android:layout_gravity="top"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:visibility="gone">
+
+    <EditText
+        android:id="@+id/editSearchText"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:hint="PDF içinde ara..."
+        android:paddingStart="12dp"
+        android:textColor="@android:color/black"
+        android:textSize="14sp" />
+
+    <ImageButton
+        android:id="@+id/btnDoSearch"
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:background="?attr/selectableItemBackground"
+        android:src="@android:drawable/ic_menu_search"
+        android:contentDescription="Ara" />
+
+    <ImageButton
+        android:id="@+id/btnCloseSearch"
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:background="?attr/selectableItemBackground"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:contentDescription="Kapat" />
+</LinearLayout>
